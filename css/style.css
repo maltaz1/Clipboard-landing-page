@@ -1,0 +1,120 @@
+main {
+    font-family: Bai Jamjuree, sans-serif;
+}
+
+.menu {
+    background: url("../images/bg-header-desktop.png") no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu img {
+    margin-top: 6rem;
+}
+
+.menu .menu-title {
+    text-align: center;
+}
+
+.menu h1 {
+    margin: 3rem 0 1rem 0;
+    font-weight: 600;
+    font-size: 2rem;
+    color: hsl(210, 10%, 33%);
+}
+
+.menu p {
+    width: 30rem;
+    font-size: 1rem;
+    color: hsl(201, 11%, 66%);
+    margin-bottom: 4rem;
+}
+
+.menu a {
+    margin: 2rem;
+    padding: 0.8rem 1.5rem 0.8rem 1.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.menu .ios {
+    background-color: hsl(171, 66%, 44%);
+    border-bottom: 4px solid hsl(171, 66%, 41%);
+    transition: 0.3s;
+}
+
+.menu .mac {
+    background-color: hsl(233, 100%, 69%);
+    border-bottom: 4px solid hsl(233, 100%, 66%);
+    transition: 0.3s;
+}
+
+.menu .ios:hover {
+    background-color: hsl(171, 66%, 40%);
+}
+
+.menu .mac:hover {
+    background-color: hsl(233, 100%, 65%);
+}
+
+.menu .menu-title {
+    margin-bottom: 10rem;
+}
+
+
+.info-titles {
+    margin: 2rem;
+    text-align: center;
+}
+
+.info-titles h2 {
+    margin: 2rem;
+    font-size: 1.8rem;
+}
+
+.info-titles p {
+    width: 35rem;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 4rem;
+}
+
+
+.info h2, h3 {
+    color: hsl(210, 10%, 33%);
+}
+
+.info p {
+    color: hsl(201, 11%, 66%);
+}
+
+aside {
+    display: flex;
+    margin-bottom: 10rem;
+}
+
+aside .pc-text {
+    margin: 6rem;
+    height: 20rem;
+}
+
+.pc-text h3 {
+    margin: 0.5rem 2rem 0.5rem 2rem;
+    font-size: 1.2rem;
+}
+
+.pc-text p {
+    margin: 0 10rem 4rem 2rem;
+    font-size: 1.1rem;
+}
+
+.devices-image {
+    display: flex;
+    justify-content: center;
+}
